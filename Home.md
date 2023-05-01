@@ -1,1 +1,3 @@
-Welcome to the Cliffhanger-Wiki!
+# Cliffhanger Wiki
+
+Wilkommen auf dem Cliffhanger-Wiki!
