@@ -1,6 +1,6 @@
 # Patch-Notes
 
-## 2023_005_01 - Erste Ergänzungen
+## 2023_05_01 - Erste Ergänzungen
 
 - Entfernen von mcJobs
 - Ergänzen von mcMMO
