@@ -1,1 +1,1 @@
-Welcome to the Cliffhanger-Wiki wiki!
+Welcome to the Cliffhanger-Wiki!
