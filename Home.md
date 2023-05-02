@@ -13,7 +13,7 @@ cliff-hanger.ddns.net:25565
 1.18.1
 
 ### Genre: 
-Survival, SMP
+SMP
 
 ### Wie kann ich dem Server joinen?
 1. Sammelt 5.000 Kanalpunkte auf einem der Livestreamer Kanäle ([Blatovi](https://www.twitch.tv/blatovi), [CmdrBen](https://www.twitch.tv/cmdrben) oder [Fesaya](https://www.twitch.tv/fesaya))
