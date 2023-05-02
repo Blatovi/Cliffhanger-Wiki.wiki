@@ -47,3 +47,6 @@ Solltet ihr innerhalb von 5-10 Minuten keinen erhalten haben, macht uns darauf a
 
 Das Team hält sich das Recht vor, das Regelwerk anpassen zu können, um auf das Spielgeschehen reagieren zu können. 
 Bei Fragen zu spezifischen Themen betreffend des Regelwerks können sich die Spieler gerne an das Moderatoren-Team wenden. 
+
+## Reports:
+Bug Reports, Feedback, Fragen oder Crash Reports könnt ihr gerne im [Discord Forum](https://discord.com/channels/776056383769804800/1102607745468878919) schreiben.
