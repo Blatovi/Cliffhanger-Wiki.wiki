@@ -1,5 +1,7 @@
 # Commands
 
+Hier findet ihr alle Commands gelistet, welche ihr als Spieler auf dem Cliff-Hanger Server braucht.
+
 ## Backpack
 
 | Command   | Usage |
