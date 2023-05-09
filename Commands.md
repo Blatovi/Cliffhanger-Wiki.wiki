@@ -27,10 +27,10 @@ Hier findet ihr alle Commands gelistet, welche ihr als Spieler auf dem Cliff-Han
 
 ## homes
 
-| Command         | Usage                                 |
-| --------------- | ------------------------------------- |
-| /sethome [name] | Erstellt ein Home mit oder ohne Namen |
-| /home [name]    | Bringt dich nachhause                 |
+| Command  | Usage                 |
+| -------- | --------------------- |
+| /sethome | Erstellt ein Home     |
+| /home    | Bringt dich nachhause |
 
 ## mcMMO
 
