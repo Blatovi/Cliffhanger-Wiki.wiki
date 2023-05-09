@@ -1,16 +1,16 @@
 # Wiki
 
-- [Cliff-Hanger Wiki](https://github.com/Blatovi/Cliffhanger-Wiki/wiki)
+- **[Cliff-Hanger Wiki](https://github.com/Blatovi/Cliffhanger-Wiki/wiki)**
   - [Infos](https://github.com/Blatovi/Cliffhanger-Wiki/wiki#infos)
   - [Regeln](https://github.com/Blatovi/Cliffhanger-Wiki/wiki#regeln)
   - [Reports](https://github.com/Blatovi/Cliffhanger-Wiki/wiki#reports)
-- [Commands](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands)
+- **[Commands](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands)**
   - [Backpack](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands#backpack)
   - [Essentials](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands#essentials)
   - [homes](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands#homes)
   - [mcMMO](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands#mcmmo)
   - [Plotsqueared](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands#plotsqueared)
-- [Patchnotes](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Patchnotes)
+- **[Patchnotes](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Patchnotes)**
 
 # Socialmedia
 
