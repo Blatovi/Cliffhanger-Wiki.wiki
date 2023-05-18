@@ -1,6 +1,6 @@
 # Patch-Notes
 
-## Patch Notes 2023_05_18 Rucksackplatz für alle - Quality of Life Changes
+## 2023_05_18 Rucksackplatz für alle - Quality of Life Changes
 
 In der verlängerten Downtime heute wurden einige Dinge ausgebessert, welche von euch bereits angesprochen wurden.
 
