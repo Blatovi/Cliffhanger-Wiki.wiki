@@ -51,7 +51,7 @@ SMP
 
 3. Hacking, X-Raying und Bug-Abuse werden mit einem Ban bestraft. Die Länge des Bans ist vom Ermessen der Moderatoren & Administratoren abhängig
 
-4. Die exzessive Nutzung von Redstone und das Nutzen von Redstone-Clocks & Commandblocks sind untersagt, um die Server Performance zu gewährleisten
+4. Jegliche Redstone Technik ist nur manuell betrieben gestattet. Automatisierte Lager sind hiervon ausgeschlossen und zu gunsten der Serverperformance verboten.
 
 5. Die TOS von Twitch gelten auch auf dem Minecraft Server, da wir verschiedene Livestreamer auf dem Server haben, die das Geschehen übertragen
 
