@@ -1,5 +1,9 @@
 # Patch-Notes
 
+## 2023_05_30 Serverperformance verbessert
+
+Über Nacht hat sich unser fleißiges Technik Team an die Arbeit gemacht und den Server vom "Schluckauf" befreit. Das heißt der Server sollte jetzt für noch mehr Spielspaß optimiert sein und auch weniger anfällig für Lags und Performance Issues. Bei Fragen oder Problemen zu dem Thema schreibt uns gerne im Forum auf dem Discord Server (https://discord.com/channels/776056383769804800/1102607745468878919).
+
 ## 2023_05_18 Rucksackplatz für alle - Quality of Life Changes
 
 In der verlängerten Downtime heute wurden einige Dinge ausgebessert, welche von euch bereits angesprochen wurden.
