@@ -59,6 +59,8 @@ SMP
 
 7. Bitte behindere oder belagere nicht die Streamer auf dem Server
 
+8. Ihr könnt gerne selbst auf dem Server streamen. Denkt aber bitte daran dem Server Credits zu geben. Verlinkt dafür einfach das Wiki (https://github.com/Blatovi/Cliffhanger-Wiki/wiki) als Command (z.B. !mcserver), den ihr mit in den Streamtitel schreibt.
+
 Das Team hält sich das Recht vor, das Regelwerk anpassen zu können, um auf das Spielgeschehen reagieren zu können.
 Bei Fragen zu spezifischen Themen betreffend des Regelwerks können sich die Spieler gerne an das Moderatoren-Team wenden.
 
