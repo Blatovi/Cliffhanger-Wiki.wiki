@@ -17,13 +17,15 @@ Hier findet ihr alle Commands gelistet, welche ihr als Spieler auf dem Cliff-Han
 
 ## Essentials
 
-| Command | Usage                                            |
-| ------- | ------------------------------------------------ |
-| /warp   | Macht Teleportation an vorbestimmte Orte möglich |
-|         | - World                                          |
-|         | - Farmwelt                                       |
-|         | - Valley                                         |
-| /kit    | Kauf eines Toolkits [/kit tools]                 |
+| Command        | Usage                                            |
+| -------------- | ------------------------------------------------ |
+| /warp          | Macht Teleportation an vorbestimmte Orte möglich |
+|                | - World                                          |
+|                | - Farmwelt                                       |
+|                | - Valley                                         |
+| /kit           | Kauf eines Toolkits [/kit tools]                 |
+| /msg <Player>  | Flüster Nachricht.                               |
+| /mail <Player> | Mail an einen Spieler.                           |
 
 ## homes
 
@@ -38,8 +40,9 @@ Da mcMMO ein sehr umfangreiches Plugin ist, vereweisen wir hier auf das Offiziel
 
 ## Plotsqueared
 
-| Command     | Usage                                                          |
-| ----------- | -------------------------------------------------------------- |
-| /plot claim | Reserviere ein freies Grundstück im Valley                     |
-| /plot info  | Zeigt die Informationen zu dem Plot, auf dem du dich befindest |
-| /plot leave | Verlassen des Plots                                            |
+| Command     | Usage                                                                           |
+| ----------- | ------------------------------------------------------------------------------- |
+| /plot claim | Reserviere ein freies Grundstück im Valley                                      |
+| /plot info  | Zeigt die Informationen zu dem Plot, auf dem du dich befindest                  |
+| /plot leave | Verlassen des Plots                                                             |
+| /plot grant | Ermöglicht es einem Anderem Mitspieler mit dingen auf dem Plot zu Interagieren. |
