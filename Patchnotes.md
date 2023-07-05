@@ -1,5 +1,9 @@
 # Patch-Notes
 
+## 2023_07_05 Mülleimer QoL Update
+
+Auf Nachfrage haben wir die Möglichkeit hinzugefügt, dass ihr euch einen eigenen Mülleimer bauen könnt. Dies könnt ihr ganz einfach machen, indem ihr ein Schild mit "[Disposal]" kennzeichnet. Fertig ist euer Mülleimer.
+
 ## 2023_05_30 Serverperformance verbessert
 
 Über Nacht hat sich unser fleißiges Technik Team an die Arbeit gemacht und den Server vom "Schluckauf" befreit. Das heißt der Server sollte jetzt für noch mehr Spielspaß optimiert sein und auch weniger anfällig für Lags und Performance Issues. Bei Fragen oder Problemen zu dem Thema schreibt uns gerne im Forum auf dem Discord Server (https://discord.com/channels/776056383769804800/1102607745468878919).
