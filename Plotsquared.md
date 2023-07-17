@@ -313,6 +313,8 @@ Secondary:
 
 Aliases: [ f, flag ]
 
+Eine Liste mit den verfügbaren Flags folgt in kürze.
+
 ### DONE
 
 Mark a plot as done
