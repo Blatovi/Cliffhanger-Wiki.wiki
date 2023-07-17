@@ -9,8 +9,9 @@
   - [Essentials](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands#essentials)
   - [homes](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands#homes)
   - [mcMMO](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands#mcmmo)
-  - [Plotsqueared](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Commands#plotsqueared)
+  - [Plotsqueared](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Plotsquared)
 - **[Patchnotes](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/Patchnotes)**
+- **[FAQ](https://github.com/Blatovi/Cliffhanger-Wiki/wiki/FAQ)**
 
 # Socialmedia
 
